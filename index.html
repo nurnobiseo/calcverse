@@ -1,26 +1,17 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="CalcVerse — a versatile all-in-one calculator suite for everyday math, finance, health, conversions and developer tools.">
-  <title>CalcVerse — All-in-One Calculator Suite</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free all-in-one calculator suite for everyday, scientific, finance, health, date, conversion and developer calculations.">
+<title>CalcVerse — All-in-One Calculator Suite</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="CalcVerse home"><span class="brand-mark">C</span><span>Calc<span class="brand-accent">Verse</span></span></a>
-      <div class="header-actions"><button class="icon-button" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☾</button><a class="github-link" href="https://github.com/nurnobiseo/calcverse" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-    </header>
-    <main>
-      <section class="hero"><div class="eyebrow"><span class="status-dot"></span> YOUR EVERYDAY CALCULATION HUB</div><h1>Every calculation.<br><span>One universe.</span></h1><p>From quick everyday math to advanced finance, health and developer tools — get accurate answers in seconds.</p><div class="hero-stats"><div><strong>50+</strong><span>Tools & calculators</span></div><div><strong>8</strong><span>Categories</span></div><div><strong>100%</strong><span>Browser-based</span></div></div></section>
-      <section class="workspace"><aside class="sidebar"><div class="section-label">CATEGORIES</div><nav id="categoryNav" aria-label="Calculator categories"></nav><div class="sidebar-note"><span>✦</span><strong>Made for everyone</strong><p>Fast, private calculations. Your inputs stay in your browser.</p></div></aside>
-      <section class="calculator-area"><div class="toolbar"><div><div class="section-label">CALCULATOR LIBRARY</div><h2 id="categoryTitle">All calculators</h2></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search calculators..." autocomplete="off"></label></div><div class="calculator-grid" id="calculatorGrid"></div><div class="calculator-panel hidden" id="calculatorPanel"><button class="back-button" id="backButton">← All calculators</button><div id="calculatorContent"></div></div></section></section>
-    </main>
-    <footer><span>© 2026 CalcVerse</span><span>Built with HTML, CSS & JavaScript</span></footer>
-  </div>
-  <script src="app.js"></script>
-</body>
-</html>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">∑</span> Calc<span>Verse</span></a><div class="top-actions"><button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☾</button><a class="github" href="https://github.com/nurnobiseo/calcverse" target="_blank" rel="noreferrer">GitHub ↗</a></div></header>
+<div class="layout">
+<aside class="sidebar"><div class="search-wrap"><input id="search" type="search" placeholder="Search calculators…"></div><nav id="nav"></nav><div class="side-foot">100% HTML · CSS · JavaScript<br>Runs locally in your browser</div></aside>
+<main class="main"><section class="welcome"><div><div class="eyebrow">YOUR EVERYDAY CALCULATION TOOLKIT</div><h1>Every calculation.<br><span>One smart workspace.</span></h1><p>Fast, accurate, and private calculators for work, study, money, health and more.</p></div><div class="hero-art">∑<i>＋</i><b>÷</b><em>×</em></div></section>
+<div class="toolbar"><div><h2 id="sectionTitle">Popular calculators</h2><p id="sectionSub">Choose a tool to get started.</p></div><span class="count" id="count"></span></div>
+<div id="cards" class="cards"></div>
+<section class="workspace hidden" id="workspace"><div class="work-head"><button id="backBtn" class="back">← All calculators</button><span class="pill" id="workCategory"></span></div><h2 id="toolTitle"></h2><p id="toolDesc"></p><div id="toolUI"></div><div class="result hidden" id="result" aria-live="polite"></div></section>
+<footer>CalcVerse · Free calculator collection · No tracking · No external libraries</footer></main></div>
+<script src="app.js"></script></body></html>
