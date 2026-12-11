@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="CalcVerse — a versatile all-in-one calculator suite for everyday math, finance, health, conversions and developer tools.">
+  <title>CalcVerse — All-in-One Calculator Suite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="CalcVerse home"><span class="brand-mark">C</span><span>Calc<span class="brand-accent">Verse</span></span></a>
+      <div class="header-actions"><button class="icon-button" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☾</button><a class="github-link" href="https://github.com/nurnobiseo/calcverse" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </header>
+    <main>
+      <section class="hero"><div class="eyebrow"><span class="status-dot"></span> YOUR EVERYDAY CALCULATION HUB</div><h1>Every calculation.<br><span>One universe.</span></h1><p>From quick everyday math to advanced finance, health and developer tools — get accurate answers in seconds.</p><div class="hero-stats"><div><strong>50+</strong><span>Tools & calculators</span></div><div><strong>8</strong><span>Categories</span></div><div><strong>100%</strong><span>Browser-based</span></div></div></section>
+      <section class="workspace"><aside class="sidebar"><div class="section-label">CATEGORIES</div><nav id="categoryNav" aria-label="Calculator categories"></nav><div class="sidebar-note"><span>✦</span><strong>Made for everyone</strong><p>Fast, private calculations. Your inputs stay in your browser.</p></div></aside>
+      <section class="calculator-area"><div class="toolbar"><div><div class="section-label">CALCULATOR LIBRARY</div><h2 id="categoryTitle">All calculators</h2></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search calculators..." autocomplete="off"></label></div><div class="calculator-grid" id="calculatorGrid"></div><div class="calculator-panel hidden" id="calculatorPanel"><button class="back-button" id="backButton">← All calculators</button><div id="calculatorContent"></div></div></section></section>
+    </main>
+    <footer><span>© 2026 CalcVerse</span><span>Built with HTML, CSS & JavaScript</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
